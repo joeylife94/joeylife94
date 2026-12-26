@@ -51,7 +51,7 @@ My background is in production backend engineering across enterprise and public-
 
 ## Production Background
 
-- **4.8 years** of production backend engineering
+- **5+ years** of backend and systems engineering, including production work
 - Java 17 / Spring Boot / Quarkus / REST
 - OAuth 2.0 / SSO / Keycloak
 - Oracle → MySQL migration across large production datasets
